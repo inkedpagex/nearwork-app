@@ -1,0 +1,373 @@
+.page {
+  padding: 3rem 0 5rem;
+  min-height: 70vh;
+}
+
+.authGate {
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.lockIcon {
+  font-size: 4rem;
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+.authGate h1 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.authGate p {
+  color: var(--foreground-muted);
+  margin-bottom: 2rem;
+}
+
+.googleBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-weight: 600;
+  background: white;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+}
+
+.googleBtn:hover {
+  border-color: #4285f4;
+  box-shadow: var(--shadow);
+}
+
+/* Header */
+.header {
+  margin-bottom: 3rem;
+}
+
+.greeting {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatarFallback {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, var(--accent), #f06292);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.greeting h1 {
+  font-size: 1.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.role {
+  color: var(--foreground-muted);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* Stats */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.statCard {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.statCard:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.statIcon {
+  font-size: 1.75rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+}
+
+.statLabel {
+  font-size: 0.85rem;
+  color: var(--foreground-muted);
+  font-weight: 500;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 3rem;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.sectionHeader h2 {
+  font-size: 1.4rem;
+}
+
+.addBtn {
+  background: var(--accent);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.addBtn:hover {
+  opacity: 0.9;
+}
+
+.viewAllBtn {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Profile List */
+.profileList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.profileRow {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.profileRow:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.profileInfo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profileAvatar {
+  width: 44px;
+  height: 44px;
+  background: var(--accent-light);
+  color: var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.profileInfo h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.15rem;
+}
+
+.profileInfo p {
+  font-size: 0.85rem;
+  color: var(--foreground-muted);
+}
+
+.statusBadge {
+  padding: 0.3rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.statusActive {
+  background: #def7ec;
+  color: #03543f;
+}
+
+.statusInactive {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+/* Jobs */
+.jobList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.jobRow {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  transition: var(--transition);
+}
+
+.jobRow:hover {
+  border-color: var(--accent);
+}
+
+.jobRow:last-child {
+  border-bottom: none;
+}
+
+/* Bookings / Inquiries */
+.bookingList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.bookingCard {
+  background: white;
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
+}
+
+.bookingCard:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.bookingMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.clientName {
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.bookingDate {
+  font-size: 0.8rem;
+  color: var(--foreground-muted);
+}
+
+.bookingMsg {
+  font-size: 0.95rem;
+  color: var(--foreground-muted);
+  font-style: italic;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.bookingActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bookingStatus {
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.replyBtn {
+  background: var(--accent);
+  color: white;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.replyBtn:hover {
+  background: #d81b60;
+}
+
+.jobRow h3 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.jobRow p {
+  font-size: 0.85rem;
+  color: var(--foreground-muted);
+}
+
+/* Empty */
+.emptyState {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+.emptyState p {
+  color: var(--foreground-muted);
+  margin-bottom: 1rem;
+}
+
+.ctaBtn {
+  background: var(--primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+}
+
+.ctaBtn:hover {
+  background: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .greeting h1 {
+    font-size: 1.35rem;
+  }
+}

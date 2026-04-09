@@ -1,0 +1,155 @@
+.card {
+  background: white;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.header {
+  padding: 1.5rem 1.5rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, var(--accent), #f06292);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.badgeAvailable {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: #def7ec;
+  color: #03543f;
+}
+
+.content {
+  padding: 1rem 1.5rem 1.5rem;
+  flex: 1;
+}
+
+.name {
+  font-size: 1.2rem;
+  margin-bottom: 0.2rem;
+}
+
+.skill {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.stats {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--foreground-muted);
+  margin-bottom: 0.75rem;
+}
+
+.price {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.price span {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--primary);
+}
+
+.actions {
+  display: flex;
+  border-top: 1px solid var(--border);
+}
+
+.chatBtn, .hireBtn {
+  flex: 1;
+  padding: 0.85rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+}
+
+.chatBtn {
+  background: white;
+  color: var(--primary);
+  border-right: 1px solid var(--border);
+}
+
+.chatBtn:hover {
+  background: #e8fdf0;
+  color: #25d366;
+}
+
+.hireBtn {
+  background: var(--primary);
+  color: white;
+}
+
+.hireBtn:hover {
+  background: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 1rem 1rem 0;
+  }
+  .avatar {
+    width: 44px;
+    height: 44px;
+    font-size: 1.1rem;
+  }
+  .badgeAvailable {
+    padding: 0.15rem 0.5rem;
+    font-size: 0.65rem;
+  }
+  .content {
+    padding: 0.75rem 1rem 1rem;
+  }
+  .name {
+    font-size: 1rem;
+  }
+  .skill {
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+  }
+  .stats {
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    margin-bottom: 0.5rem;
+  }
+  .price span {
+    font-size: 1rem;
+  }
+  .chatBtn, .hireBtn {
+    padding: 0.65rem 0.4rem;
+    font-size: 0.8rem;
+    gap: 0.2rem;
+  }
+}

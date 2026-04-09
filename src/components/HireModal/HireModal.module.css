@@ -1,0 +1,195 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: fadeOverlay 0.2s ease;
+}
+
+@keyframes fadeOverlay {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  max-width: 480px;
+  width: 90%;
+  position: relative;
+  animation: slideUp 0.3s ease;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.closeBtn {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  font-size: 1.25rem;
+  color: var(--foreground-muted);
+  background: var(--surface);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeBtn:hover {
+  background: var(--border);
+}
+
+.title {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  color: var(--foreground-muted);
+  margin-bottom: 2rem;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.optionWhatsapp, .optionCall, .optionRequest {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  text-align: left;
+  transition: var(--transition);
+  text-decoration: none;
+  color: inherit;
+}
+
+.optionWhatsapp:hover {
+  border-color: #25d366;
+  background: #e8fdf0;
+}
+
+.optionCall:hover {
+  border-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.optionRequest:hover {
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+
+.optionIcon {
+  font-size: 1.5rem;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.optionWhatsapp:hover .optionIcon {
+  background: #c6f6d5;
+}
+
+.optionCall:hover .optionIcon {
+  background: #dbeafe;
+}
+
+.optionRequest:hover .optionIcon {
+  background: #fce4ec;
+}
+
+.options strong {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.options p {
+  font-size: 0.85rem;
+  color: var(--foreground-muted);
+  margin: 0;
+}
+
+.requestForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.textarea {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 100px;
+  width: 100%;
+}
+
+.textarea:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 2px var(--accent-light);
+}
+
+.formActions {
+  display: flex;
+  gap: 1rem;
+}
+
+.backBtn {
+  flex: 1;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-weight: 600;
+}
+
+.sendBtn {
+  flex: 1;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+}
+
+.sendBtn:hover {
+  opacity: 0.9;
+}
+
+.success {
+  text-align: center;
+  padding: 2rem;
+}
+
+.successIcon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.success p {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
